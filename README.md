@@ -1,4 +1,4 @@
-# X402 Thirdweb Implementation
+# X402 Implementation using Thirdweb SDK
 
 A Next.js application demonstrating the **HTTP 402 Payment Required** protocol using Thirdweb's x402 SDK.
 
@@ -137,11 +137,6 @@ const thirdwebFacilitator = facilitator({
 3. **Pay**: Click the payment button and approve the transaction
 4. **Verify**: Check console logs to see payment verification
 5. **Success**: Receive the premium content response
-
-### Getting Test Tokens
-
-- **Base Sepolia ETH**: [Base Sepolia Faucet](https://www.coinbase.com/faucets/base-sepolia-faucet)
-- **USDC**: Bridge from other testnets or use Uniswap testnet
 
 ## Resources & Documentation
 
